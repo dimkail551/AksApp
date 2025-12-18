@@ -1,0 +1,40 @@
+<resources>
+    <!-- IntroActivity -->
+    <string name="app_name">My Application3</string>
+
+    <string name="intro_text">Browse The Latest Styles From Top Brands\n Get Personalized Recommendations\nEnjoy Fast, Free Shipping</string>
+    <string name="startBtn">Let\'s Get Started</string>
+    <!-- MainActivity -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="user">User</string>
+    <string name="search_hint">Search here</string>
+    <string name="filter_by_brand">Filter By Brand</string>
+    <string name="explorer">Explorer</string>
+    <string name="cart">Cart</string>
+    <string name="wishlist">Wishlist</string>
+    <!-- DetailActivity -->
+    <string name="title">Title</string>
+    <string name="price">$0</string>
+    <string name="select_size">Select Size</string>
+    <string name="rating">5</string>
+    <string name="description">Description</string>
+    <string name="add_to_cart">Add To Cart</string>
+    <string name="write_comment">Write a comment</string>
+    <string name="submit_comment">Submit</string>
+    <!-- CartActivity Strings -->
+    <string name="cart_empty_message">Your Cart Is Empty</string>
+    <string name="cart_title">My Cart</string>
+    <string name="checkout_button">Check Out</string>
+    <string name="subtotal_label">Subtotal</string>
+    <string name="delivery_fee_label">Delivery Fee</string>
+    <string name="tax_label">Discount</string>
+    <string name="total_label">Total</string>
+    <string name="currency_placeholder">$-</string>
+    <!-- Strings for WishlistActivity -->
+    <string name="wishlist_title">Wishlist</string>
+    <string name="wishlist_empty_message">Your wishlist is empty.</string>
+    <string name="wishlist_button_add_to_cart">To Cart</string>
+    <string name="wishlist_button_remove">Remove</string>
+    <string name="wishlist_button_action">Wishlist Button</string>
+    <string name="wishlist_action_message">Wishlist button clicked</string>
+</resources>

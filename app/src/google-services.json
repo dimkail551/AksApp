@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1023144233752",
+    "firebase_url": "https://aksapp-da6da-default-rtdb.firebaseio.com",
+    "project_id": "aksapp-da6da",
+    "storage_bucket": "aksapp-da6da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1023144233752:android:5c5cdd530177b414832c6d",
+        "android_client_info": {
+          "package_name": "com.example.AksApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9OoTyfrtqBOsb-DquzR4nAzsIhIfvSIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

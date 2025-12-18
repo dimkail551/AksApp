@@ -1,0 +1,16 @@
+<!-- res/drawable/rounded_navbar_image_bg.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000" /> <!-- Transparent background to ensure the bitmap is visible -->
+            <corners android:radius="16dp" /> <!-- Adjust the radius as needed -->
+        </shape>
+    </item>
+    <item>
+        <bitmap
+            android:src="@drawable/bgnb"
+            android:gravity="center"
+            android:tileMode="disabled"
+            />
+    </item>
+</layer-list>

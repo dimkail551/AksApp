@@ -1,0 +1,41 @@
+<resources>
+    <!-- IntroActivity -->
+    <string name="app_name">Η Εφαρμογή μας</string>
+
+    <string name="intro_text">Ανακαλύψτε τις Τελευταίες Τάσεις Από Κορυφαίες Μάρκες\nΛάβετε Προσωποποιημένες Προτάσεις\nΑπολαύστε Γρήγορη Δωρεάν Αποστολή</string>
+    <string name="startBtn">Ας Ξεκινήσουμε</string>
+    <!-- MainActivity -->
+    <string name="welcome_back">Καλώς Ήρθατε Ξανά</string>
+    <string name="user">Χρήστη</string>
+    <string name="search_hint">Αναζήτηση εδώ</string>
+    <string name="filter_by_brand">Φίλτρο κατά Μάρκα</string>
+    <string name="explorer">Εξερεύνηση</string>
+    <string name="cart">Καλάθι</string>
+    <string name="wishlist">Λίστα Επιθυμιών</string>
+
+    <!-- DetailActivity -->
+    <string name="title">Τίτλος</string>
+    <string name="price">0€</string>
+    <string name="select_size">Επιλέξτε Μέγεθος</string>
+    <string name="rating">5</string>
+    <string name="description">Περιγραφή</string>
+    <string name="add_to_cart">Προσθήκη στο Καλάθι</string>
+    <string name="write_comment">Γράψτε ένα σχόλιο</string>
+    <string name="submit_comment">Υποβολή</string>
+    <!-- CartActivity -->
+    <string name="cart_empty_message">Το Καλάθι Σας Είναι Άδειο</string>
+    <string name="cart_title">Το Καλάθι Μου</string>
+    <string name="checkout_button">Ολοκλήρωση Αγοράς</string>
+    <string name="subtotal_label">Σύνολο</string>
+    <string name="delivery_fee_label">Κόστος Αποστολής</string>
+    <string name="tax_label">Εκπτωση</string>
+    <string name="total_label">Συνολικό</string>
+    <string name="currency_placeholder">€-</string>
+    <!--WishlistActivity -->
+    <string name="wishlist_title">Λίστα Επιθυμιών</string>
+    <string name="wishlist_empty_message">Η λίστα επιθυμιών σας είναι άδεια.</string>
+    <string name="wishlist_button_add_to_cart">Καλάθι</string>
+    <string name="wishlist_button_remove">Αφαίρεση</string>
+    <string name="wishlist_button_action">Κουμπί Λίστας Επιθυμιών</string>
+    <string name="wishlist_action_message">Κουμπί λίστας επιθυμιών πατήθηκε</string>
+</resources>
